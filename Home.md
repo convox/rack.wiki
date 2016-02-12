@@ -1,6 +1,6 @@
 Welcome to Convox Rack.
 
-GitHub is the source of truth for the software, issues and changes in flight. Slack ([invite](http://invite.convox.com/)) is where to communicate about Convox and related subjects like Docker and AWS.
+GitHub is the source of truth for the software, issues and changes in flight. Slack ([invite](http://invite.convox.com/)) is where to communicate about Convox and related subjects like Docker and AWS. The core team uses a [Trello board](https://trello.com/b/4twuArTa/rack) for project management.
 
 ## Contribution Guidelines
 

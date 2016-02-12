@@ -3,7 +3,7 @@ Welcome to the rack wiki!
 ## Project Guidelines
 
 * Feel welcomed and encouraged to contribute and ask for help from the maintainers and community
-* Do as little as possible. Let tools like Go, Docker, AWS, etc. do the heavy lifting.
+* Do as little as possible. Let tools and services like Go, Docker, AWS, etc. do the heavy lifting.
 * Document first, code simple solutions next, maintain and evolve after, perfect last if ever.
 * Write [idiomatic Go](https://golang.org/doc/effective_go.html)
 * Follow templates and checklists for safely and confidently root causing problems and releasing fixes ([example](https://github.com/convox/rack/pull/343))

@@ -1,5 +1,11 @@
 The convox team relies on checklists to safely release software.
 
+## Quick CLI Release Playbook
+- [ ] Pass checks
+- [ ] Code review
+- [ ] Merge into master
+- [ ] Release CLI
+
 ## CLI Release Playbook
 - [ ] Rebase against master
 - [ ] Pass checks

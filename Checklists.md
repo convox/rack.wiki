@@ -21,3 +21,17 @@ The convox team relies on checklists to safely release software.
 - [ ] Update dev and testing racks
 - [ ] Publish release
 - [ ] Release CLI
+
+## Multi-PR Release Playbook
+- [ ] Rebase against master
+- [ ] Pass checks
+- [ ] Code review
+- [ ] Merge into master
+- [ ] Merge other PRs to include in the release
+- [ ] Master passes checks
+- [ ] Release master
+- [ ] Pass CI
+- [ ] Update dev and testing racks
+- [ ] If rack or app formation changes, test upgrade → re-deploy existing app → downgrade cycle
+- [ ] Publish release
+- [ ] Release CLI

@@ -6,6 +6,6 @@ GitHub is the source of truth for the software, issues and changes in flight. Sl
 
 * Feel welcomed and encouraged to contribute and ask for help from the maintainers and community. Make others feel welcomed and helped.
 * Do as little as possible. Integrate tools and services like Go, Docker, AWS, etc. do the heavy lifting.
-* Document first ([repo](https://github.com/convox/convox.github.io)), code simple solutions next, maintain and evolve after, perfect last if ever.
-* Write [idiomatic Go](https://golang.org/doc/effective_go.html)
-* Follow templates and checklists ([example](https://github.com/convox/rack/pull/343)) and use automation ([example](https://circleci.com/gh/convox/rack/tree/singleton-notifier)) for safely and confidently root causing problems and releasing fixes
+* Document first, code simple solutions next, maintain and evolve after, perfect last if ever.
+* Write [idiomatic Go](https://golang.org/doc/effective_go.html).
+* Follow templates and checklists ([example](https://github.com/convox/rack/pull/343)) and use automation ([example](https://circleci.com/gh/convox/rack/tree/singleton-notifier)) for safely and confidently root causing problems and releasing fixes.

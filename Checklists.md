@@ -29,7 +29,7 @@ The convox team relies on checklists to safely release software.
 - [ ] Release CLI
 
 ## Multi-PR Release Playbook
-- [ ] Create a multi-release branch
+- [ ] Create a pre-release branch
 - [ ] Merge other PRs to include in the release
 - [ ] Pass checks
 - [ ] Release branch

@@ -1,0 +1,12 @@
+## Milestone Release
+- [ ] /release branch
+- [ ] Pass CI
+- [ ] Code review
+- [ ] Merge into master
+- [ ] /release master
+- [ ] Pass CI
+- [ ] Update dev and testing racks
+- [ ] If rack or app formation changes, test upgrade → re-deploy existing app → downgrade cycle
+- [ ] Create [Rack release record](https://github.com/convox/rack/releases) and/or update [docs](https://github.com/convox/convox.github.io)
+- [ ] Publish release
+- [ ] Release CLI

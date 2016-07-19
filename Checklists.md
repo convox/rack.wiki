@@ -1,4 +1,11 @@
-The convox team relies on checklists to safely release software.
+The convox team relies on checklists to safely manage and release software.
+
+* Project Management
+* Release Management
+* Code Maintenance
+* System Operations
+
+# Release Checklists
 
 ## Quick CLI Release Playbook
 - [ ] Code review
@@ -41,3 +48,11 @@ The convox team relies on checklists to safely release software.
 - [ ] Publish release
 - [ ] Release CLI
 
+# Management Checklists
+
+## GitHub Triage
+
+- [ ] Review [all bugs](https://github.com/pulls?utf8=%E2%9C%93&q=is%3Aopen+org%3Aconvox+sort%3Aupdated-asc+label%3Abug+). Are they still bugs?
+- [ ] Review [all issues with no label](https://github.com/pulls?utf8=%E2%9C%93&q=is%3Aopen+org%3Aconvox+sort%3Aupdated-asc+no%3Alabel). Are they bugs or enhancements or wontfix?
+- [ ] Stretch: Review [all enhancements](https://github.com/pulls?utf8=%E2%9C%93&q=is%3Aopen+org%3Aconvox+sort%3Aupdated-asc+label%3Aenhancement+). Are they still enhancements or wontfix?
+- [ ] Stretch: Review [all issues with no milestone](https://github.com/pulls?utf8=%E2%9C%93&q=is%3Aopen+org%3Aconvox+sort%3Aupdated-asc+no%3Amilestone+). Sort them into subsystems (dev tools, API, builds) and/or versions (0.9, 1.0, 1.1).

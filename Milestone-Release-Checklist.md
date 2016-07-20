@@ -5,6 +5,8 @@
 - [ ] Merge into master
 - [ ] Release master
 - [ ] Pass CI
+- [ ] Close milestone pull requests
+- [ ] Close milestone
 - [ ] Update staging Racks
 - [ ] Deploy canaries
 - [ ] Update [release notes](https://github.com/convox/rack/releases)

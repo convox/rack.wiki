@@ -5,7 +5,6 @@
 - [ ] Merge into master
 - [ ] Release master
 - [ ] Pass CI
-- [ ] Close milestone pull requests
 - [ ] Close milestone
 - [ ] Update staging Racks
 - [ ] Deploy canaries

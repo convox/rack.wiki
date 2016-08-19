@@ -7,18 +7,11 @@ The convox team relies on checklists to safely manage and release software.
 
 # Release Checklists
 
-## Quick CLI Release Playbook
-- [ ] Code review
-- [ ] Merge into master
-- [ ] Release CLI
-
-## CLI Release Playbook
-- [ ] Rebase against master
-- [ ] Release branch ()
-- [ ] Pass CI ()
-- [ ] Code review
-- [ ] Merge into master
-- [ ] Release CLI
+## Multi-PR Release Playbook
+- [ ] Make a milestone with 20160819
+- [ ] Assign PRs to the milestone
+- [ ] Run `bin/milestone-pr 20160819` locally. Needs `git config --global github.token "token_here"`
+- [ ] Follow Release Checklist
 
 ## Release Playbook
 - [ ] Rebase against master
@@ -32,11 +25,18 @@ The convox team relies on checklists to safely manage and release software.
 - [ ] Publish release
 - [ ] Release CLI
 
-## Multi-PR Release Playbook
-- [ ] Make a milestone with 20160819
-- [ ] Assign PRs to the milestone
-- [ ] Run `bin/milestone-pr 20160819` locally. Needs `git config --global github.token "token_here"`
-- [ ] Follow Release Checklist
+## Quick CLI Release Playbook
+- [ ] Code review
+- [ ] Merge into master
+- [ ] Release CLI
+
+## CLI Release Playbook
+- [ ] Rebase against master
+- [ ] Release branch ()
+- [ ] Pass CI ()
+- [ ] Code review
+- [ ] Merge into master
+- [ ] Release CLI
 
 # Management Checklists
 

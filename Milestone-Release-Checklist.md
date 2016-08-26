@@ -8,10 +8,10 @@
 - [ ] Record release number: 
 - [ ] Pass CI
 - [ ] Update demo
-- [ ] Deploy httpd on demo
+- [ ] Deploy demo/httpd
 - [ ] Update staging
-- [ ] Deploy site-staging
-- [ ] Deploy console-staging
+- [ ] Deploy staging/site-staging
+- [ ] Deploy staging/console-staging
 - [ ] Update [release notes](https://github.com/convox/rack/releases)
 - [ ] Update documentation
 - [ ] Publish release

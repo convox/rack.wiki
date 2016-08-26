@@ -4,7 +4,7 @@
 - [ ] Code review
 - [ ] Merge into master
 - [ ] Close milestone
-- [ ] Release master (*Release*: )
+- [ ] Release master (*record number*)
 - [ ] Pass CI
 - [ ] Update demo
 - [ ] Deploy httpd on demo

@@ -4,10 +4,13 @@
 - [ ] Code review
 - [ ] Merge into master
 - [ ] Close milestone
-- [ ] Release master
+- [ ] Release master (*Release*: )
 - [ ] Pass CI
-- [ ] Update staging Racks
-- [ ] Deploy canaries
+- [ ] Update demo
+- [ ] Deploy httpd on demo
+- [ ] Update staging
+- [ ] Deploy site-staging
+- [ ] Deploy console-staging
 - [ ] Update [release notes](https://github.com/convox/rack/releases)
 - [ ] Update documentation
 - [ ] Publish release

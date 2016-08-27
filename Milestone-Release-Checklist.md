@@ -9,6 +9,7 @@
 - [ ] Pass CI
 - [ ] Update demo
 - [ ] Deploy demo/httpd
+- [ ] Deploy demo/rails
 - [ ] Update staging
 - [ ] Deploy staging/site-staging
 - [ ] Deploy staging/console-staging

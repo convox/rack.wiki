@@ -7,12 +7,12 @@
 - [ ] Release master
 - [ ] Record release number: 
 - [ ] Pass CI
-- [ ] Update demo, wait for stabilization
-- [ ] Deploy demo/httpd with --wait, verify HTTP
-- [ ] Deploy demo/rails with --wait, verify HTTP
-- [ ] Update staging, wait for stabilization
-- [ ] Deploy staging/site-staging with --wait, verify HTTP
-- [ ] Deploy staging/console-staging with --wait, verify HTTP
+- [ ] Update demo
+- [ ] Deploy demo/httpd
+- [ ] Deploy demo/rails
+- [ ] Update staging
+- [ ] Deploy staging/site-staging
+- [ ] Deploy staging/console-staging
 - [ ] Update [release notes](https://github.com/convox/rack/releases)
 - [ ] Update documentation
 - [ ] Publish release

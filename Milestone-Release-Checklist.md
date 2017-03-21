@@ -15,5 +15,6 @@
 - [ ] Deploy staging/console-staging
 - [ ] Update [release notes](https://github.com/convox/rack/releases)
 - [ ] Documentation review
+- [ ] Release notes
 - [ ] Publish release
 - [ ] Release CLI

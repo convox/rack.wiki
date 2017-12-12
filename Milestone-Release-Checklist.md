@@ -10,7 +10,8 @@
 - [ ] Update staging
 - [ ] Deploy staging/site-staging
 - [ ] Deploy staging/console-staging
-- [ ] Verbose [release notes](https://github.com/convox/rack/releases)
+- [ ] Deploy staging/httpd
+- [ ] Write [release notes](https://github.com/convox/rack/releases)
 - [ ] Documentation review
 - [ ] Publish release
 - [ ] Release CLI

@@ -1,7 +1,6 @@
 ## Milestone Release
 - [ ] Release branch
 - [ ] Pass CI
-- [ ] Code review
 - [ ] Merge into master
 - [ ] Close milestone
 - [ ] Release master

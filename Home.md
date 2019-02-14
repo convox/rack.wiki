@@ -1,3 +1,1 @@
-Welcome to Convox Rack.
-
-GitHub is the source of truth for the software, issues and changes in flight. 
+This wiki documents the processes and tooling needed to generate and release changes to Rack.

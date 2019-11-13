@@ -9,4 +9,3 @@
 - [ ] Write [release notes](https://github.com/convox/rack/releases)
 - [ ] Documentation review
 - [ ] Publish release
-- [ ] Update Homebrew

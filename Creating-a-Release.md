@@ -15,6 +15,11 @@ Start following the checklist in the new release PR:
   * you'll see one appear for your version after the release finishes.. when the release finishes the bot will post here to slack with the version
   *a branch release will look like `YYYMMMDDETC-BRANCHNAME`
 * For "Release master" run `/release create` in Slack #general
-* For "Write release notes" follow the formatting of past releases
+* For "Write release notes":
+  * Go to https://github.com/convox/rack/releases
+  * Click on your release number
+  * Edit the release
+  * follow the formatting of past releases
+  * Click 'Publish Release' when finished to save the release notes
 * to publish the release you need to do `/release publish <number>`
   * this will also create the entry on the community forums

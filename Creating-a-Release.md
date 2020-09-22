@@ -10,7 +10,7 @@ Start following the checklist in the new release PR:
 
 * For "Release branch" run `/release create <milestone>` in Slack #general
   * creating a release takes ~10 minutes.. sometimes up to 15
-* CI builds: https://circleci.com/gh/convox/workflows/rack 
+* CI builds: https://app.circleci.com/pipelines/github/convox/rack 
   * the workflows that end in "/ release" are release ci
   * you'll see one appear for your version after the release finishes.. when the release finishes the bot will post here to slack with the version
   *a branch release will look like `YYYMMMDDETC-BRANCHNAME`

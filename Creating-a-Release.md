@@ -12,8 +12,9 @@ Start following the checklist in the new release PR:
   * creating a release takes ~18 minutes.. sometimes up to 20
 * CI builds: https://app.circleci.com/pipelines/github/convox/rack 
   * the workflows that end in "/ release" are release ci
-  * you'll see one appear for your version after the release finishes.. when the release finishes the bot will post here to slack with the version
-  *a branch release will look like `YYYMMMDDETC-BRANCHNAME`
+  * you'll see one appear for your version after the release finishes.. when the release finishes the bot will post here to slack with the version a branch release will look like `YYYMMMDDETC-BRANCHNAME`
+  * you must approve `ci/circleci: release/additional-tests` to run the update/downgrade tests, unless the latest release is broken or in a bad state.
+
 * For "Release master" run `/release create` in Slack #general
 * For "Write release notes":
   * Go to https://github.com/convox/rack/releases

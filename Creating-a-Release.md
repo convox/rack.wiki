@@ -8,7 +8,7 @@
 
 Start following the checklist in the new release PR:
 
-* For "Release branch" run `/release create <milestone>` in Slack #general
+* For "Release branch" run `/release create <milestone>` in Slack #ops
   * creating a release takes ~18 minutes.. sometimes up to 20
 * CI builds: https://app.circleci.com/pipelines/github/convox/rack 
   * the workflows that end in "/ release" are release ci

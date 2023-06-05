@@ -1,11 +1,5 @@
 ## Milestone Release
-- [ ] Release branch
+- [ ] Release branch(guide: https://github.com/convox/rack/wiki/Create-DEV-release)
 - [ ] Pass CI
 - [ ] Merge into master
-- [ ] Close milestone
-- [ ] Release master
-- [ ] Record release number: 
-- [ ] Pass CI
-- [ ] Write [release notes](https://github.com/convox/rack/releases)
-- [ ] Documentation review
-- [ ] Publish release
+- [ ] Release and Publish(guide: https://github.com/convox/rack/wiki/Create-PROD-release-and-publish)

@@ -4,6 +4,7 @@
   * This will create a tag and trigger a github action
   * Once that github action completes successfully you can use that tag as release version
   * This will also trigger e2e tests on circle ci
+  * Wait until e2e tests on circle ci are passed
 
 ### Publish
 * Create a github release from that release tag: https://github.com/convox/rack/releases
